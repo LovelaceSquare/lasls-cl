@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+type: software
+title: "Local Asymmetric Least Squares (LAsLS)"
+version: "1.1"
+date-released: 2026-04-02
+authors:
+  - family-names: "Gómez-Sánchez"
+    given-names: "Adrián"
+repository-code: "https://github.com/LovelaceSquare/lasls-cl"
+url: "https://lovelacesquare.org/the-square/codes/local-asymmetric-least-squares-lasls"
+license: MIT
+keywords:
+  - chemometrics
+  - matlab
+  - preprocessing
+  - lasls
+  - local-asymmetric-least-squares
+  - baseline-correction
+  - interval-based
+  - whittaker-smoother
+preferred-citation:
+  type: article
+  title: "Local Asymmetric Least Squares (LAsLS) for Noisy and Complex Baseline Correction"
+  authors:
+    - family-names: "Gómez-Sánchez"
+      given-names: "Adrián"
+    - family-names: "Torres-Cobos"
+      given-names: "Berta"
+    - family-names: "Rocha de Oliveira"
+      given-names: "Rodrigo"
+  journal: "Journal of Chemometrics"
+  volume: 40
+  issue: 8
+  year: 2026
+  doi: "10.1002/cem.70169"
